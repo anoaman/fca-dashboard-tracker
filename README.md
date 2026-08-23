@@ -1,6 +1,6 @@
 # FCA Dashboard — IDX Graduation Tracker
 
-A real-time dashboard for tracking FCA (Foreign Capital Accumulation) graduation progress on the Indonesia Stock Exchange (IDX). Powered by Stockbit API with Yahoo Finance fallback.
+A real-time dashboard for tracking Full Call Auction (FCA) graduation progress on the Indonesia Stock Exchange (IDX). Powered by Stockbit API with Yahoo Finance fallback.
 
 **Live:** https://fca-dashboard-gamma.vercel.app
 
@@ -121,7 +121,7 @@ vercel deploy --prod --yes
 
 | Term | Meaning |
 |------|---------|
-| **FCA** | Foreign Capital Accumulation |
+| **FCA** | Full Call Auction, the trading mechanism used for stocks on IDX's Special Monitoring Board |
 | **Graduation** | When a stock's foreign accumulation hits the target threshold |
 | **Full Target** | Total FCA shares needed for graduation |
 | **Current Total** | Shares accumulated so far |
